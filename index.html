@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101b2c">
+  <meta name="description" content="ESSOR helps ecommerce brands build stronger Shopify stores, convert more visitors and grow with a clear, measurable strategy.">
+  <title>ESSOR — Ecommerce growth, built with intention</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--ink:#101b2c;--muted:#657084;--paper:#f7f8fa;--white:#fff;--lime:#c8f169;--line:#e6e9ee;--blue:#315bdf}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:"DM Sans",sans-serif}a{color:inherit;text-decoration:none}.wrap{width:min(1160px,calc(100% - 48px));margin:auto}
+    .nav{height:82px;display:flex;align-items:center;justify-content:space-between}.brand{font:800 27px Manrope,sans-serif;letter-spacing:-1.8px}.brand span{color:var(--blue)}.navlinks{display:flex;gap:32px;color:#586276;font-size:14px}.navlinks a:hover{color:var(--ink)}.navcta,.btn{display:inline-flex;align-items:center;justify-content:center;background:var(--ink);color:white;padding:13px 20px;border-radius:7px;font-weight:700;font-size:13px;transition:.2s}.navcta:hover,.btn:hover{transform:translateY(-2px);background:#243958}
+    .hero{padding:78px 0 92px;background:radial-gradient(circle at 84% 25%,#e6edff 0,transparent 29%),var(--paper)}.eyebrow{display:inline-flex;gap:9px;align-items:center;font-size:11px;letter-spacing:1.7px;text-transform:uppercase;font-weight:700;color:#53617a}.eyebrow:before{content:"";width:23px;height:2px;background:var(--blue)}h1,h2,h3,p{margin-top:0}h1{font:800 clamp(46px,7vw,82px)/1.04 Manrope,sans-serif;letter-spacing:-5px;max-width:780px;margin:22px 0}.hero h1 em{font-style:normal;color:var(--blue)}.lead{font-size:18px;line-height:1.75;color:var(--muted);max-width:590px}.hero-actions{display:flex;gap:13px;align-items:center;margin-top:30px}.btn.secondary{background:transparent;color:var(--ink);border:1px solid #cfd5df}.btn.secondary:hover{background:white}.hero-note{font-size:12px;color:#778195;margin-top:22px}.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;align-items:center;gap:48px}.visual{background:var(--ink);border-radius:18px;padding:27px;color:white;min-height:350px;position:relative;overflow:hidden;box-shadow:0 25px 70px #182b4a22}.visual:after{content:"";position:absolute;width:250px;height:250px;border-radius:50%;background:#315bdf;right:-85px;top:-95px;filter:blur(1px);opacity:.8}.visual-top{display:flex;justify-content:space-between;color:#c2cada;font-size:11px;position:relative;z-index:1}.visual-title{font:700 22px Manrope;max-width:230px;margin:38px 0 24px;position:relative;z-index:1}.metric{display:grid;grid-template-columns:1fr 1fr;gap:12px;position:relative;z-index:1}.metric-card{background:#ffffff12;border:1px solid #ffffff1c;padding:17px;border-radius:10px}.metric-card small{display:block;color:#bdc7d8;font-size:10px;margin-bottom:9px}.metric-card strong{font:700 23px Manrope}.metric-card span{color:var(--lime);font-size:11px;display:block;margin-top:5px}.visual-foot{position:absolute;bottom:23px;left:27px;color:#aebbd0;font-size:11px;z-index:1}
+    .trust{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:24px 0}.trust-inner{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}.trust-label{font-size:11px;text-transform:uppercase;letter-spacing:1.3px;color:#8992a2}.platforms{display:flex;gap:30px;align-items:center;color:#586276;font:700 14px Manrope}.platforms span{white-space:nowrap}
+    section{padding:100px 0}.section-head{max-width:650px;margin-bottom:48px}.section-head h2{font:800 clamp(34px,4vw,52px)/1.12 Manrope;letter-spacing:-2.6px;margin:15px 0}.section-head p{color:var(--muted);line-height:1.75}.services{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.service{background:white;border:1px solid var(--line);padding:28px;border-radius:12px;min-height:235px;transition:.2s}.service:hover{transform:translateY(-4px);box-shadow:0 15px 40px #172a4610}.number{font:700 12px Manrope;color:var(--blue)}.service h3{font:700 19px Manrope;margin:25px 0 10px}.service p{color:var(--muted);font-size:14px;line-height:1.7;margin:0}
+    .dark{background:var(--ink);color:white}.dark .section-head p{color:#b5bfd0}.approach{display:grid;grid-template-columns:.9fr 1.1fr;gap:80px;align-items:start}.steps{border-top:1px solid #ffffff2a}.step{display:grid;grid-template-columns:45px 1fr;gap:18px;padding:23px 0;border-bottom:1px solid #ffffff2a}.step b{color:var(--lime);font:700 13px Manrope}.step h3{font:700 17px Manrope;margin:0 0 7px}.step p{font-size:13px;line-height:1.7;color:#b5bfd0;margin:0}
+    .fit{display:grid;grid-template-columns:1fr 1fr;gap:18px}.fit-card{padding:30px;border-radius:12px;background:white;border:1px solid var(--line)}.fit-card h3{font:700 19px Manrope}.fit-card p{font-size:14px;line-height:1.7;color:var(--muted);margin-bottom:0}.fit-card.highlight{background:#edf2ff;border-color:#dce5ff}
+    .cta{padding:78px 0;background:var(--lime)}.cta-inner{display:flex;justify-content:space-between;align-items:center;gap:35px}.cta h2{font:800 clamp(34px,4vw,52px)/1.1 Manrope;letter-spacing:-2.4px;max-width:650px;margin:12px 0}.cta p{color:#475332;line-height:1.7;margin:0}.cta .btn{background:var(--ink);white-space:nowrap}
+    footer{background:#0b1422;color:#aeb8c9;padding:34px 0}.footer-inner{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}.footer-brand{font:800 23px Manrope;color:white;letter-spacing:-1.5px}.footer-brand span{color:var(--lime)}footer small{font-size:12px}
+    @media(max-width:850px){.hero-grid,.approach{grid-template-columns:1fr}.visual{max-width:520px}.services{grid-template-columns:repeat(2,1fr)}.approach{gap:35px}.cta-inner{align-items:flex-start;flex-direction:column}}
+    @media(max-width:600px){.wrap{width:min(100% - 36px,1160px)}.nav{height:70px}.navlinks{display:none}.hero{padding:58px 0 65px}h1{letter-spacing:-3px}.lead{font-size:16px}.hero-actions{align-items:stretch;flex-direction:column;max-width:250px}.visual{min-height:320px;padding:22px}.services,.fit{grid-template-columns:1fr}section{padding:72px 0}.platforms{gap:16px;flex-wrap:wrap}.trust-inner{align-items:flex-start;flex-direction:column}.cta{padding:62px 0}}
+  </style>
+</head>
+<body>
+  <header class="wrap nav">
+    <a class="brand" href="#" aria-label="ESSOR home">ESSOR<span>.</span></a>
+    <nav class="navlinks" aria-label="Main navigation"><a href="#services">What we do</a><a href="#approach">Our approach</a><a href="#fit">Who we help</a></nav>
+    <a class="navcta" href="mailto:hello@essor.agency?subject=Let's%20talk%20ecommerce%20growth">Start a conversation ↗</a>
+  </header>
+  <main>
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div>
+          <div class="eyebrow">Ecommerce growth partner</div>
+          <h1>Build better.<br>Convert more.<br><em>Grow with intent.</em></h1>
+          <p class="lead">ESSOR helps ecommerce businesses turn their online stores into stronger growth engines — through sharper strategy, better customer experiences and marketing built around measurable outcomes.</p>
+          <div class="hero-actions"><a class="btn" href="mailto:hello@essor.agency?subject=Let's%20talk%20ecommerce%20growth">Let's talk growth ↗</a><a class="btn secondary" href="#services">Explore our services</a></div>
+          <p class="hero-note">Clear priorities. Practical execution. Growth that makes business sense.</p>
+        </div>
+        <div class="visual" aria-label="ESSOR growth framework illustration">
+          <div class="visual-top"><span>THE ESSOR METHOD</span><span>01 / 03</span></div>
+          <div class="visual-title">A stronger store starts with a smarter system.</div>
+          <div class="metric">
+            <div class="metric-card"><small>FOUNDATION</small><strong>01</strong><span>Understand</span></div>
+            <div class="metric-card"><small>EXPERIENCE</small><strong>02</strong><span>Improve</span></div>
+            <div class="metric-card"><small>ACQUISITION</small><strong>03</strong><span>Attract</span></div>
+            <div class="metric-card"><small>PERFORMANCE</small><strong>04</strong><span>Optimise</span></div>
+          </div>
+          <div class="visual-foot">Strategy and execution, working together.</div>
+        </div>
+      </div>
+    </section>
+    <div class="trust"><div class="wrap trust-inner"><span class="trust-label">Built around the tools that power commerce</span><div class="platforms"><span>Shopify</span><span>Meta</span><span>Google</span><span>Klaviyo</span><span>TikTok</span></div></div></div>
+    <section id="services">
+      <div class="wrap">
+        <div class="section-head"><div class="eyebrow">What we do</div><h2>Every part of the store should move the business forward.</h2><p>From the first product decision to the next stage of scale, we focus on the work that improves the customer journey and supports sustainable ecommerce growth.</p></div>
+        <div class="services">
+          <article class="service"><span class="number">01 / STRATEGY</span><h3>Ecommerce strategy</h3><p>Clarify your positioning, audience, offer and growth priorities with a practical plan built around your business goals.</p></article>
+          <article class="service"><span class="number">02 / STOREFRONT</span><h3>Shopify store design</h3><p>Build or refine a polished, mobile-first storefront that makes products easier to discover and buying easier to complete.</p></article>
+          <article class="service"><span class="number">03 / CONVERSION</span><h3>Conversion optimisation</h3><p>Identify friction across product pages, navigation, cart and checkout — then prioritise improvements that matter.</p></article>
+          <article class="service"><span class="number">04 / ACQUISITION</span><h3>Paid media direction</h3><p>Plan and improve customer acquisition across Meta, Google and other relevant channels with clear measurement.</p></article>
+          <article class="service"><span class="number">05 / RETENTION</span><h3>Email and lifecycle marketing</h3><p>Develop useful automated journeys, campaigns and customer touchpoints that encourage repeat engagement and purchases.</p></article>
+          <article class="service"><span class="number">06 / INTELLIGENCE</span><h3>Product and market research</h3><p>Assess demand, competitors, product opportunities and customer intent before committing time and marketing budget.</p></article>
+        </div>
+      </div>
+    </section>
+    <section class="dark" id="approach">
+      <div class="wrap approach">
+        <div class="section-head"><div class="eyebrow">Our approach</div><h2>Less guesswork. More deliberate progress.</h2><p>We start by understanding where your business is today. Then we identify the highest-impact opportunities and build a focused plan to act on them.</p></div>
+        <div class="steps">
+          <div class="step"><b>01</b><div><h3>Discover</h3><p>Understand your store, products, customers, competitors and current performance.</p></div></div>
+          <div class="step"><b>02</b><div><h3>Prioritise</h3><p>Separate urgent fixes from longer-term opportunities and agree what success should look like.</p></div></div>
+          <div class="step"><b>03</b><div><h3>Execute</h3><p>Improve the storefront, customer journey and marketing activities in a coordinated way.</p></div></div>
+          <div class="step"><b>04</b><div><h3>Learn and optimise</h3><p>Review the available data, understand what is working and keep improving the system.</p></div></div>
+        </div>
+      </div>
+    </section>
+    <section id="fit">
+      <div class="wrap">
+        <div class="section-head"><div class="eyebrow">Who we help</div><h2>For businesses ready to take their next step.</h2><p>Good growth work starts with the right problem. Whether you are preparing to launch or improving an established store, the first step is understanding what you need most.</p></div>
+        <div class="fit">
+          <div class="fit-card"><h3>Launching an online store?</h3><p>Get the foundations right: product direction, store structure, customer experience and a sensible plan for attracting your first customers.</p></div>
+          <div class="fit-card highlight"><h3>Already selling online?</h3><p>Find the bottlenecks holding back performance and focus on improvements across conversion, acquisition and customer retention.</p></div>
+        </div>
+      </div>
+    </section>
+    <section class="cta"><div class="wrap cta-inner"><div><div class="eyebrow">Your next step starts here</div><h2>Let's find the next opportunity in your ecommerce business.</h2><p>Tell us where you are and what you want to achieve.</p></div><a class="btn" href="mailto:hello@essor.agency?subject=ESSOR%20growth%20enquiry">Start a conversation ↗</a></div></section>
+  </main>
+  <footer><div class="wrap footer-inner"><a class="footer-brand" href="#">ESSOR<span>.</span></a><small>© <span id="year"></span> ESSOR. Ecommerce growth, built with intention.</small><small>Strategy · Storefront · Performance</small></div></footer>
+  <script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body>
+</html>
